@@ -1,5 +1,7 @@
 // Import global population dataset
-var population = imageCollection;
+var population = ee.ImageCollection(
+  'CIESIN/GPWv411/GPW_Population_Count'
+);
 
 print('Population dataset', population);
 print('Number of images', population.size());
